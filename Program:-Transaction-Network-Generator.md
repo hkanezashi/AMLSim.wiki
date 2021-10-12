@@ -38,7 +38,7 @@ In this case, all following parameter files should be located at `paramFiles/1K`
 - `transactionType.csv`: Transaction distribution parameter file
 - `schema.json`: Schema definition file (JSON format)
 
-The descriptions of these file contents are [here](https://github.com/IBM/AMLSim/wiki/Data-Schema-for-Input-Parameters-and-Generated-Data-Set#input-parameter-files). 
+The descriptions of these file contents are [here](https://github.com/hkanezashi/AMLSim/wiki/Data-Schema-for-Input-Parameters-and-Generated-Data-Set#input-parameter-files). 
 
 
 # How to run

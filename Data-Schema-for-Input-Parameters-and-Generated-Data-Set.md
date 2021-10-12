@@ -6,12 +6,13 @@ and then the specification for generated data set as output is as follows.
 - [Input Files](#input-parameter-files)
   - [Account List](#account-list-accountscsv)
   - [Degree Distribution List](#degree-distribution-list-degreecsv)
-  - [Alert Pattern List](#alert-pattern-list-alertpatternscsv)
+  - [AML Typology List](#aml-typology-list-alertpatternscsv)
   - [Transaction Type List](#transaction-type-list-transactiontypecsv)
 - [Output Files](#output-files)
   - [Account List](#accounts-accountscsv)
-  - [Transaction List](#transactions-txcsv-and-cash-transactions-cash_txcsv)
-  - [Alert List](#alert-alertscsv)
+  - [Transaction List](#transactions-transactionscsv)
+  - [Alert Member List](#alert-members-alert_accountscsv)
+  - [Alert Transaction List](#alert-transactions-alert_transactionscsv)
 
 ---
 
@@ -115,8 +116,8 @@ Note: **(optional)** columns will be added if the input account list file has th
   - `close_dt`: Date when this account is closed
   - `initial_deposit`: Initial balance (float)
   - `tx_behavior_id`: Transaction behavior model code (int):
-  See also [Normal transaction models](https://github.com/IBM/AMLSim/wiki/Transaction-Model:-Normal-Behavior-Model)
-  and [AML typology models](https://github.com/IBM/AMLSim/wiki/Transaction-Model:-Alert-Model)
+  See also [Normal transaction models](https://github.com/hkanezashi/AMLSim/wiki/Transaction-Model:-Normal-Behavior-Model)
+  and [AML typology models](https://github.com/hkanezashi/AMLSim/wiki/Transaction-Model:-Alert-Model)
   - `bank_id`: Bank ID which this account belongs to (string) 
   - `first_name`: **(optional)** first name of the customer (string)
   - `last_name`: **(optional)** last name of the customer (string)
@@ -136,8 +137,7 @@ Note: **(optional)** columns will be added if the input account list file has th
 
 The latter half of columns are omitted for brevity because these are optional.
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/schema/output/accounts.png" width="640px" alt="accounts.csv">
-
+![accounts](images/schema/output/accounts.png "accounts.csv")
 
 ## Transactions (transactions.csv)
 
@@ -153,7 +153,7 @@ The latter half of columns are omitted for brevity because these are optional.
 
 ### Example
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/schema/output/transactions.png" width="640px" alt="transactions.csv">
+![transactions](images/schema/output/transactions.png "transactions.csv")
 
 
 ## Alert members (alert_accounts.csv)
@@ -170,7 +170,7 @@ The latter half of columns are omitted for brevity because these are optional.
 
 ### Example
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/schema/output/alert_accounts.png" width="640px" alt="alert_accounts.csv">
+![alert_accounts](images/schema/output/alert_accounts.png "alert_accounts.csv")
 
 
 ## Alert transactions (alert_transactions.csv)
@@ -186,6 +186,5 @@ The latter half of columns are omitted for brevity because these are optional.
 
 ### Example
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/schema/output/alert_transactions.png" width="640px" alt="alert_transactions.csv">
-
+![alert_transactions](images/schema/output/alert_transactions.png "alert_transactions.csv")
 

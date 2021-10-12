@@ -1,6 +1,6 @@
 
 Here is a description of normal account transaction behavior models.
-Suspicious behavior models (AML typologies) are described [here](https://github.com/IBM/AMLSim/wiki/Transaction-Model:-Alert-Mode). 
+Suspicious behavior models (AML typologies) are described [here](https://github.com/hkanezashi/AMLSim/wiki/Transaction-Model:-Alert-Mode). 
 
 ## Implementations
 The Java implementation of all normal transaction typologies (models) is in the `src/amlsim/model/normal/` directory (amlsim.model.normal package)
@@ -24,7 +24,7 @@ Implementation: `SingleTransactionModel.java`
 - The account initially has a certain amount of money in its account called "INIT_BALANCE" (e.g.$1000) - which is determined by the initial stage of the simulator. 
 Initial amounts are determined randomly between specified amounts in the parameter file located at a file named "prop.ini" under the top directory of AMLSim. 
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/normal/1_single.png" width="320px" alt="single">
+![normal-1-single](images/model/normal/1_single.png "Single Transaction")
 
 
 **TODO: We are planning to update this model to answer the following questions as the future work.**
@@ -44,7 +44,7 @@ Implementation: `FanOutTransactionModel.java`
   - The originator or beneficiary can be an individual (typed "I") or a business account (typed "B").
   - All transaction amounts are similar (current balance of the originator divided by the number of neighbors).
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/normal/2_fan_out.png" width="320px" alt="fan_out">
+![normal-2-fanout](images/model/normal/2_fan_out.png "Fan-out Transaction")
 
 
 ## 3. Fan-in
@@ -55,7 +55,7 @@ Implementation: `FanInTransactionModel.java`
   - Example 1: Citizens pay taxes or public utility charges to the government
   - Example 2: Supporters donate some money to a public organization
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/normal/3_fan_in.png" width="320px" alt="fan_in">
+![normal-3-fanin](images/model/normal/3_fan_in.png "Fan-in Transaction")
 
 
 ## 4. Mutual
@@ -66,7 +66,7 @@ Implementation: `MutualTransactionModel.java`
   - Transaction dates may have a significant difference (e.g. one month).
   - Example: Loan or debt.
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/normal/4_mutual.png" width="320px" alt="mutual">
+![normal-4-mutual](images/model/normal/4_mutual.png "Mutual Transaction")
 
 
 ## 5. Forward
@@ -75,8 +75,7 @@ Implementation: `ForwardTransactionModel.java`
 
 - When a (trusted) account receives money, it sends the same amount of money to another account immediately.
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/normal/5_forward.png" width="320px" alt="forward">
-
+![normal-5-forward](images/model/normal/5_forward.png "Forward Transaction")
 
 
 ## 6. Periodical
@@ -87,5 +86,5 @@ Implementation: `PeriodicalTransactionModel.java`
   - Ex. Allowance or salary.
   - The originator and beneficiary should have close relationships such as family or co-workers.
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/normal/6_periodical.png" width="320px" alt="periodical">
+![normal-6-periodical](images/model/normal/6_periodical.png "Periodical Transaction")
 

@@ -1,5 +1,5 @@
 This page describes AML typologies (alert and SAR models).
-See [this page](https://github.com/IBM/AMLSim/wiki/Alerts-and-SARs) for the definition of "alert" and "SAR".
+See [this page](https://github.com/hkanezashi/AMLSim/wiki/Alerts-and-SARs) for the definition of "alert" and "SAR".
 
 ## Implementation
 The Java implementation of all AML typologies (suspicious transaction models) is in the `src/amlsim/model/aml/` directory (`amlsim.model.aml` package).
@@ -32,7 +32,7 @@ All subclasses must have these following methods:
  A suspicious account *m* (the main account of the AML typology)
  distributes (large or rounded amount of) money to other multiple accounts *a*, *b* and *c*.
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/aml/1_fan_out.png" width="320px" alt="Fan-out">
+![alert-1-fanout](images/model/aml/1_fan_out.png "Fan-out")
 
 
 ## 2. Fan-in (multiple sender and single receiver accounts)
@@ -40,7 +40,7 @@ All subclasses must have these following methods:
 
  Suspicious accounts (*a*, *b*, and *c*) send large or rounded amount of money to the main account *m*.
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/aml/2_fan_in.png" width="320px" alt="Fan-in">
+![alert-2-fanin](images/model/aml/2_fan_in.png "Fan-in")
 
 ## 3. Cycle
  Implementation: `CycleTypology.java`
@@ -49,7 +49,7 @@ All subclasses must have these following methods:
  The beneficiary account sends 90% of the received money to another neighbor.
  Finally, the last member *d* sends money to the main account *m*.
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/aml/3_cycle.png" width="320px" alt="Cycle">
+![alert-3-fanout](images/model/aml/3_cycle.png "Cycle")
 
 
 ## 4. Bipartite (currently under construction)
@@ -57,8 +57,8 @@ All subclasses must have these following methods:
  
  Some originator accounts distribute money to other multiple accounts.
  The common originators (*m* and *n*) and beneficiaries (*a*, *b*, and *c*) may have unobvious relationships
- 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/aml/4_bipartite.png" width="320px" alt="Bipartite">
+
+![alert-4-bipartite](images/model/aml/4_bipartite.png "Bipartite")
 
 
 ## 5. Stacked Bipartite (currently under construction)
@@ -68,7 +68,7 @@ All subclasses must have these following methods:
  All transactions between the first originator accounts (*m1* and *m2*) and the intermediate accounts (*a1*, *a2* and *a3*) precede 
  all transactions between the intermediate accounts and the last beneficiary accounts (*b1* and *b2*).
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/aml/5_stack.png" width="320px" alt="Stacked bipartite">
+![alert-5-stack](images/model/aml/5_stack.png "Stack")
 
 ## 6. Random (currently under construction)
  Implementation: `RandomTypology.java`
@@ -78,14 +78,14 @@ All subclasses must have these following methods:
  Unlike the cycle typology, the destination account is chosen randomly
  and the final beneficiary account is not always the main account.
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/aml/6_random.png" width="320px" alt="Random">
+![alert-6-random](images/model/aml/6_random.png "Random")
 
 ## 7. Scatter-Gather (currently under construction)
  Implementation: `ScatterGatherTypology.java`
 
  The main account distributes money to several members, and then these accounts send most of the received money to single account.
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/aml/7_scatter_gather.png" width="320px" alt="Scatter-Gather">
+![alert-7-scattergather](images/model/aml/7_scatter_gather.png "Scatter-Gather")
 
 In this example, the main originator account *m* distributes a large sum of money to some intermediate accounts *a1, a2* and *a3* **(fan-out phase)**. 
 Then, these intermediate accounts send 90% of the received money to the beneficiary account *n* **(fan-in phase)**.
@@ -97,7 +97,7 @@ Finally, each intermediate account holds $10,000 (10% of the received money) as 
 
  Some of member accounts send money to the main account, and then the main account distributes most of the total received money to other members.
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/model/aml/8_gather_scatter.png" width="320px" alt="Gather-Scatter">
+![alert-8-gatherscatter](images/model/aml/8_gather_scatter.png "Gather-Scatter")
 
 In this example, some originator accounts *a1, a2* and *a3* send money to the main account *m* **(fan-in phase)**.
 The main account distributes 90% of the total received money to other beneficiary accounts *b1, b2* and *b3* **(fan-out phase)**.

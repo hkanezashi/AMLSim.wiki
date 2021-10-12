@@ -7,7 +7,7 @@ Some alerts are SARs and others are not (called **"false alert"**).
 All accounts involved in the SAR transactions are flagged SAR regardless of each of them is main account or not.
 Accounts involved in no alert transactions or only false alert transactions are flagged non-SAR.
 
-<img src="https://github.com/IBM/AMLSim/wiki/images/overview/sar_accounts.png" width="320px" alt="SAR-Accounts">
+![sar-accounts](images/overview/sar_accounts.png "Definition of SAR Accounts")
 
 # Alert Parameter File
 Alerts (or SARs) are defined at an alert parameter file (alertPatterns.csv) like this:
@@ -57,11 +57,11 @@ That means each SAR accounts is never involved in two or more SAR transaction se
 # How to find out SAR accounts and transactions from output CSV files
 
 ## Accounts
-The sixth column `prior_sar_count` of the [account list CSV](https://github.com/IBM/AMLSim/wiki/Data-Schema-for-Input-Parameters-and-Generated-Data-Set#accounts-accountscsv)
+The sixth column `prior_sar_count` of the [account list CSV](https://github.com/hkanezashi/AMLSim/wiki/Data-Schema-for-Input-Parameters-and-Generated-Data-Set#accounts-accountscsv)
 indicates whether the account is SAR (`true`) or non-SAR (`false`).
 
 ## Transactions
-The seventh column `is_sar` of the [transaction list CSV](https://github.com/IBM/AMLSim/wiki/Data-Schema-for-Input-Parameters-and-Generated-Data-Set#transactions-transactionscsv)
-or the third column `is_sar` of the [alert transaction list CSV](https://github.com/IBM/AMLSim/wiki/Data-Schema-for-Input-Parameters-and-Generated-Data-Set#alert-transactions-alert_transactionscsv)
+The seventh column `is_sar` of the [transaction list CSV](https://github.com/hkanezashi/AMLSim/wiki/Data-Schema-for-Input-Parameters-and-Generated-Data-Set#transactions-transactionscsv)
+or the third column `is_sar` of the [alert transaction list CSV](https://github.com/hkanezashi/AMLSim/wiki/Data-Schema-for-Input-Parameters-and-Generated-Data-Set#alert-transactions-alert_transactionscsv)
 indicates whether the transaction is SAR (`True`) or non-sar (`False`).
 

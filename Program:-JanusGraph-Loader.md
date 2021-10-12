@@ -14,7 +14,7 @@ JanusGraph loader is a Groovy script to load a generated transaction graph to [J
     cd /path/to/janusgraph-x.y.z-hadoop2/
     ./bin/janusgraph.sh start
     ```
-1. Put the generated account list `accounts.csv` and transaction list `tx.csv` files with the [Transaction Log Converter](https://github.com/IBM/AMLSim/wiki/Program:-Transaction-Log-Converter) at the `output` directory. 
+1. Put the generated account list `accounts.csv` and transaction list `tx.csv` files with the [Transaction Log Converter](https://github.com/hkanezashi/AMLSim/wiki/Program:-Transaction-Log-Converter) at the `output` directory. 
     ```bash
     cp /path/to/sample/1K/*.csv outputs/
     ```

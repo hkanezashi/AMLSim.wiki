@@ -7,22 +7,23 @@
 
 ## GPML Results
 - Sparse (56,021 transactions)
-![Sparse (56,021 transactions)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547101376012_results.png)
+  ![density-sparse](images/gpml/1_density/sparse.png "Sparse (56,021 transactions)")
 
 - Medium (96,463 transactions)
-![Medium (96,463 transactions)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547101462258_results.png)
+  ![density-medium](images/gpml/1_density/medium.png "Medium (96,463 transactions)")
 
 - Dense (160,970 transactions)
-![Dense (160,970 transactions)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547101496365_results.png)
+  ![density-dense](images/gpml/1_density/dense.png "Dense (160,970 transactions)")
 
 - 239,385 transactions
-![239,385 transactions](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547101849850_results.png)
+  ![density-239385](images/gpml/1_density/239385.png "239,385 transactions")
 
 - 276,359 transactions
-![276,359 transactions](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547101873002_results.png)
+  ![density-276359](images/gpml/1_density/239385.png "276,359 transactions")
+
 
 ## Findings
- In dense transaction networks, the combinations which yield the largest precision is undirected cycle feature, but the recall drops to around 0.2. The best number of edges is around 160K.
+In dense transaction networks, the combinations which yield the largest precision is undirected cycle feature, but the recall drops to around 0.2. The best number of edges is around 160K.
 
 # Example 2: Number of Fraud Patterns and False Alerts
 
@@ -34,16 +35,17 @@
 
 ## GPML Results
 - 50 fraud patterns (500 false alerts)
-![50 fraud patterns (500 false alerts)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547101686075_results.png)
+  ![numalerts-50](images/gpml/2_numalerts/50.png "50 fraud patterns (500 false alerts)")
 
 - 100 fraud patterns (1,000 false alerts)
-![100 fraud patterns (1,000 false alerts)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547101714847_results.png)
+  ![numalerts-100](images/gpml/2_numalerts/100.png "100 fraud patterns (1,000 false alerts)")
 
 - 200 fraud patterns (2,000 false alerts)
-![200 fraud patterns (2,000 false alerts)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547101741099_results.png)
+  ![numalerts-200](images/gpml/2_numalerts/200.png "200 fraud patterns (2,000 false alerts)")
+
 
 ## Findings
- The recall values are more stable with more fraud patterns (more than 0.8 with 200 fraud patterns). The graph feature combinations of undirected cycles and egonet gain the precision and F1-score.
+The recall values are more stable with more fraud patterns (more than 0.8 with 200 fraud patterns). The graph feature combinations of undirected cycles and egonet gain the precision and F1-score.
 
 
 # Example 3: Size of Fraud patterns (length of cycle patterns)
@@ -55,25 +57,27 @@
 ### 100 fraud patterns and 1,000 false alerts
 
 - Triangle (3-length cycles)
-![Triangle (3-length cycles)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547101990437_results.png)
+  ![cycle-100-triangle](images/gpml/3_cycle/100-triangle.png "Triangle (3-length cycles)")
 
 - Square (4-length cycles)
-![Square (4-length cycles)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547102013082_results.png)
+  ![cycle-100-square](images/gpml/3_cycle/100-square.png "Square (4-length cycles)")
 
 - Pentagon (5-length cycles)
-![Pentagon (5-length cycles)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547102043524_results.png)
+  ![cycle-100-pentagon](images/gpml/3_cycle/100-pentagon.png "Pentagon (5-length cycles)")
 
 
 ### 200 fraud patterns and 2,000 false alerts
 
 - Triangle
-![Triangle](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547119845190_results.png)
+  ![cycle-200-triangle](images/gpml/3_cycle/200-triangle.png "Triangle (3-length cycles)")
 
 - Square
-![Square](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547119853101_results.png)
+  ![cycle-200-square](images/gpml/3_cycle/200-square.png "Square (4-length cycles)")
 
 - Pentagon
-![Pentagon](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547119861566_results.png)
+  ![cycle-200-pentagon](images/gpml/3_cycle/200-pentagon.png "Pentagon (5-length cycles)")
+
+
 
 ## Findings
 The recall values are stable with the triangle fraud patterns. With the square and pentagon fraud patterns, the recall values drop to 0.4-0.5 for some features.
@@ -88,16 +92,17 @@ The recall values are stable with the triangle fraud patterns. With the square a
 
 ## GPML Results
 - 100 Pentagons (5-length cycles)
-![100 Pentagons (5-length cycles)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547119572485_results.png)
+  ![type-100-pentagon](images/gpml/4_type/100-pentagon.png "100 Pentagons (5-length cycles)")
 
 - 100 Fan-in/out (5 vertices)
-![100 Fan-in/out (5 vertices)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547119593374_results.png)
+  ![type-100-fan](images/gpml/4_type/100-fan.png "100 Fan-in/out (5 vertices)")
 
 - 200 Pentagons (5-length cycles)
-![200 Pentagons (5-length cycles)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547119646159_results.png)
+  ![type-200-pentagon](images/gpml/4_type/200-pentagon.png "200 Pentagons (5-length cycles)")
 
 - 200 Fan-in/out (5 vertices)
-![200 Fan-in/out (5 vertices)](https://d2mxuefqeaa7sj.cloudfront.net/s_37CC3DD7D0454D6C437995325A6C58BABA15AC7EC584E3160003631DE7DD375E_1547119672182_results.png)
+  ![type-200-fan](images/gpml/4_type/200-fan.png "200 Fan-in/out (5 vertices)")
+
 
 ## Findings
 In fan-in/out fraud patterns, there are trade-offs between precision and recall values, and recall values dropped to 0.2-0.4 in some feature combinations.

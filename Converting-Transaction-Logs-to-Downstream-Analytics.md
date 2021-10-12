@@ -18,7 +18,7 @@ Example:
 python scripts/convert_logs.py conf.json
 ```
 
-After running this script, the following converted files can be found at the `outputs` directory. See [here](https://github.com/IBM/AMLSim/wiki/Data-Schema-for-Input-Parameters-and-Generated-Data-Set#output-files) for the schema of these files.
+After running this script, the following converted files can be found at the `outputs` directory. See [here](https://github.com/hkanezashi/AMLSim/wiki/Data-Schema-for-Input-Parameters-and-Generated-Data-Set#output-files) for the schema of these files.
 - `accounts.csv`: Account list
 - `tx.csv`: Transaction list
 - `alerts.csv`: Alert list
